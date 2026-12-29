@@ -94,5 +94,23 @@
     },
     "stable_superiority": false
   },
-  "training_uses_real_player_replays": false
+  "training_uses_real_player_replays": false,
+  "local_evaluations": {
+    "specialist_standard": {
+      "condition": "fixed Golem deck",
+      "details": "local-standard.json",
+      "estimated_elo": 1611.8,
+      "games": 180
+    },
+    "generalist_standard": {
+      "condition": "snapshot meta decks assigned to both sides",
+      "details": "local-generalist-standard.json",
+      "estimated_elo": 1561.3,
+      "elo_ci95": [
+        1506.0,
+        1616.6
+      ],
+      "games": 180
+    }
+  }
 }

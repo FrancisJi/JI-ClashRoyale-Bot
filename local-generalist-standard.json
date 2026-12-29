@@ -1,0 +1,198 @@
+{
+  "model": "JI-1.0",
+  "model_sha256": "c04368a76cefb15acb1d5de25ef119f322279fe14d6dd43daf71d891b528e580",
+  "mode": "generalist",
+  "budget": "standard",
+  "local_unofficial": true,
+  "protocol": {
+    "crforge": "00739ac285fd7499d1c2d051376b86f1d1e3b25c",
+    "towerbench_eval": "b4301987855b864d91e365aac37f391aca957029",
+    "snapshot": "17.456.261213-20261221",
+    "snapshot_sha256": "d46587e8335f45b011420d8027c8de1f1116474a64b8292f2b1a91e9348249d5",
+    "seed": 319121097,
+    "reference": "golemsmash-v1",
+    "reference_elo": {
+      "elo": 1548.5,
+      "elo_se": 14.82
+    },
+    "mirrored_pairs": 90,
+    "games": 180,
+    "card_level": 11,
+    "tower_level": 11,
+    "decision_ticks": 5,
+    "action_delay_ticks": 20,
+    "action_mask": "v2",
+    "temperature": 0.25,
+    "schedule_sha256": "3c611a6c6582a8743278fd3e549a410700d0d33bc19db1ec0059da9a37220066",
+    "snapshot_meta_decks": 20
+  },
+  "estimated_elo": 1561.3,
+  "elo_ci95": [
+    1506.0,
+    1616.6
+  ],
+  "total": {
+    "games": 180,
+    "wins": 94,
+    "losses": 86,
+    "draws": 0,
+    "win_rate": 0.5222222222222223,
+    "score_rate": 0.5222222222222223
+  },
+  "own_decks": 17,
+  "own_deck_results": {
+    "bait": {
+      "games": 6,
+      "wins": 2,
+      "losses": 4,
+      "draws": 0,
+      "win_rate": 0.3333333333333333,
+      "score_rate": 0.3333333333333333
+    },
+    "balloon": {
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.0,
+      "score_rate": 0.0
+    },
+    "bridge-spam": {
+      "games": 20,
+      "wins": 13,
+      "losses": 7,
+      "draws": 0,
+      "win_rate": 0.65,
+      "score_rate": 0.65
+    },
+    "electro-giant": {
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "draws": 0,
+      "win_rate": 0.375,
+      "score_rate": 0.375
+    },
+    "elixir-golem": {
+      "games": 4,
+      "wins": 3,
+      "losses": 1,
+      "draws": 0,
+      "win_rate": 0.75,
+      "score_rate": 0.75
+    },
+    "goblin-drill": {
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "draws": 0,
+      "win_rate": 0.5,
+      "score_rate": 0.5
+    },
+    "golem": {
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "win_rate": 1.0,
+      "score_rate": 1.0
+    },
+    "graveyard": {
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "win_rate": 0.25,
+      "score_rate": 0.25
+    },
+    "hog-rider": {
+      "games": 4,
+      "wins": 1,
+      "losses": 3,
+      "draws": 0,
+      "win_rate": 0.25,
+      "score_rate": 0.25
+    },
+    "hyperbait": {
+      "games": 10,
+      "wins": 3,
+      "losses": 7,
+      "draws": 0,
+      "win_rate": 0.3,
+      "score_rate": 0.3
+    },
+    "lava-hound": {
+      "games": 4,
+      "wins": 2,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.5,
+      "score_rate": 0.5
+    },
+    "minion-giant": {
+      "games": 30,
+      "wins": 21,
+      "losses": 9,
+      "draws": 0,
+      "win_rate": 0.7,
+      "score_rate": 0.7
+    },
+    "ram-rider": {
+      "games": 18,
+      "wins": 10,
+      "losses": 8,
+      "draws": 0,
+      "win_rate": 0.5555555555555556,
+      "score_rate": 0.5555555555555556
+    },
+    "recruits": {
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "draws": 0,
+      "win_rate": 0.375,
+      "score_rate": 0.375
+    },
+    "royal-giant": {
+      "games": 6,
+      "wins": 4,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.6666666666666666,
+      "score_rate": 0.6666666666666666
+    },
+    "royal-hogs": {
+      "games": 24,
+      "wins": 16,
+      "losses": 8,
+      "draws": 0,
+      "win_rate": 0.6666666666666666,
+      "score_rate": 0.6666666666666666
+    },
+    "x-bow": {
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "draws": 0,
+      "win_rate": 0.25,
+      "score_rate": 0.25
+    }
+  },
+  "quality": {
+    "illegal_actions": 0,
+    "truncations": 0,
+    "bot_errors": 0,
+    "hangs": 0,
+    "candidate_run_refusals": 34,
+    "candidate_stalled_games": 1,
+    "evaluation_note": "The 10-elixir stall flagged in one game is included in all results."
+  },
+  "local_diagnostic": {
+    "games": 4,
+    "decisions": 2001,
+    "all_eight_checks_pass": true,
+    "hidden_deck_invariance_pass": true
+  },
+  "per_game_csv_sha256": "e722eaf8da057c57cffdc53f408bc10ce6348158d75426247e86e00f260e9587",
+  "wall_time_seconds": 1453.26
+}

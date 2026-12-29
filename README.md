@@ -15,6 +15,10 @@ An offline Clash Royale research agent by Francis Ji. The release is a Golem Spe
 
 The historical Standard estimate uses GolemSmash v1 as the only reference. The paired holdout difference is −0.63 percentage points, 95% CI [−4.69, +3.44]. The evidence does not establish a stable advantage over the pretrained baseline. TowerBench maintainers determine the live leaderboard score. [Local historical record](local-standard.json) · [Protocol and provenance](model-card.json) · [TowerBench methodology](https://ofthevalley.cc/towerbench/evaluation.html)
 
+## Generalist Standard
+
+On 2026-12-29, the same frozen JI-1.0 ONNX scored **1561.3 local Estimated Elo** (95% CI 1506.0–1616.6) with **94 W / 86 L / 0 D** over 180 games. TowerBench assigned decks to both sides from the historical meta snapshot, and JI-1.0 used 17 distinct decks. The evaluator flagged one 10-elixir stall. All 180 games are included. The specialist run kept JI-1.0 on its Golem deck. Both runs used the same simulator revision, snapshot and single reference, GolemSmash v1. The two estimates describe different deck conditions and the public leaderboard runs its own evaluation. [Protocol and deck-level results](local-generalist-standard.json) · [Paired game records](generalist-standard-games.csv)
+
 ## Run the adapter
 
 1. Install [crforge](https://github.com/voonhous/crforge) and its Python environment with game tables you are permitted to use. Install the Python dependencies with `python3 -m pip install -r requirements.txt`.

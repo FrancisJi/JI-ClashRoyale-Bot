@@ -17,8 +17,20 @@ python3 -m towerbench test --bot ji_towerbench:make --deck specialist.json --dia
 
 最新工具的诊断文本会显示其固定规格 d2488107，诊断清单另列实际传入的已构建引擎。提交时附清单供维护者复验。
 
+## Generalist 通用评测
+
+用同一份 JI-1.0.onnx，评测命令省略 `--deck`。双方由 TowerBench 分配快照中的卡组。这项评测不需要另一份权重。固定快照的本地 Standard 结果为 **1561.3**（95% 区间 1506.0–1616.6），180 局 94 胜、86 负、0 平。[结果与固定协议](local-generalist-standard.json) · [逐局结果](generalist-standard-games.csv)
+
+复跑时使用结果所列的 crforge 与评测工具提交，安装对应本机数据表，再指定同一快照。下面是该次评测的计分参数，补上 `--install` 与 `--tables` 可指向本机固定安装。
+
+~~~bash
+towerbench eval --bot ji_towerbench:make --budget standard \
+  --opponents golemsmash-v1 --seed 319121097 \
+  --offline --snapshot 17.456.261213-20261221 --out ./ji-generalist
+~~~
+
 ## 建申请 Issue
 
-- **标题**　`Model submission: JI-1.0 (Golem Specialist)`
+- **标题**　`Model submission: JI-1.0 (Golem Specialist and Generalist)`
 - **内容**　使用同目录的 [英文申请正文](TOWERBENCH-ISSUE.md)。已填入 GitHub Release、适配器、卡组、MIT 归属和公开诊断链接。
-- **确认**　打开 [新建 TowerBench Issue](https://github.com/ofthevalley/towerbench/issues/new) 并发送。结果由维护者运行榜单赛程后发布。1611.8 为历史本地单参考结果，保留为复现信息。
+- **确认**　打开 [新建 TowerBench Issue](https://github.com/ofthevalley/towerbench/issues/new) 并发送。结果由维护者运行榜单赛程后发布。两项本地单参考结果均附复现协议。
