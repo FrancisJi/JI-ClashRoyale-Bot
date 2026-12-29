@@ -1,0 +1,162 @@
+{
+  "snapshot": "17.456.261213-20261221",
+  "snapshot_sha256": "d46587e8335f45b011420d8027c8de1f1116474a64b8292f2b1a91e9348249d5",
+  "engine": "00739ac285fd7499d1c2d051376b86f1d1e3b25c",
+  "tool": "b4301987855b864d91e365aac37f391aca957029",
+  "seed": 319121097,
+  "opponents": [
+    "golemsmash-v1"
+  ],
+  "schedule_digest": "f167a28256a6f874ab130e5728ae82e6903737c482d86ed7947a020ae6a77f6b",
+  "mode": "specialist",
+  "unofficial": true,
+  "custom_deck_unadjusted_matchups": false,
+  "elo": 1611.8,
+  "ci95": [
+    1552.9,
+    1670.6
+  ],
+  "total": {
+    "games": 180,
+    "wins": 131,
+    "losses": 49,
+    "draws": 0,
+    "win_rate": 0.7277777777777777
+  },
+  "by_ai": {
+    "golemsmash-v1": {
+      "games": 180,
+      "wins": 131,
+      "losses": 49,
+      "draws": 0,
+      "win_rate": 0.7277777777777777
+    }
+  },
+  "by_deck": {
+    "hyperbait": {
+      "games": 10,
+      "wins": 9,
+      "losses": 1,
+      "draws": 0,
+      "win_rate": 0.9
+    },
+    "bridge-spam": {
+      "games": 14,
+      "wins": 9,
+      "losses": 5,
+      "draws": 0,
+      "win_rate": 0.6428571428571429
+    },
+    "x-bow": {
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "draws": 0,
+      "win_rate": 0.5
+    },
+    "goblin-drill": {
+      "games": 8,
+      "wins": 6,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.75
+    },
+    "balloon": {
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "win_rate": 1.0
+    },
+    "electro-giant": {
+      "games": 8,
+      "wins": 5,
+      "losses": 3,
+      "draws": 0,
+      "win_rate": 0.625
+    },
+    "ram-rider": {
+      "games": 24,
+      "wins": 18,
+      "losses": 6,
+      "draws": 0,
+      "win_rate": 0.75
+    },
+    "recruits": {
+      "games": 10,
+      "wins": 9,
+      "losses": 1,
+      "draws": 0,
+      "win_rate": 0.9
+    },
+    "elixir-golem": {
+      "games": 4,
+      "wins": 3,
+      "losses": 1,
+      "draws": 0,
+      "win_rate": 0.75
+    },
+    "hog-rider": {
+      "games": 6,
+      "wins": 4,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.6666666666666666
+    },
+    "royal-hogs": {
+      "games": 22,
+      "wins": 18,
+      "losses": 4,
+      "draws": 0,
+      "win_rate": 0.8181818181818182
+    },
+    "minion-giant": {
+      "games": 32,
+      "wins": 19,
+      "losses": 13,
+      "draws": 0,
+      "win_rate": 0.59375
+    },
+    "bait": {
+      "games": 4,
+      "wins": 4,
+      "losses": 0,
+      "draws": 0,
+      "win_rate": 1.0
+    },
+    "golem": {
+      "games": 6,
+      "wins": 3,
+      "losses": 3,
+      "draws": 0,
+      "win_rate": 0.5
+    },
+    "lava-hound": {
+      "games": 6,
+      "wins": 4,
+      "losses": 2,
+      "draws": 0,
+      "win_rate": 0.6666666666666666
+    },
+    "graveyard": {
+      "games": 6,
+      "wins": 5,
+      "losses": 1,
+      "draws": 0,
+      "win_rate": 0.8333333333333334
+    },
+    "royal-giant": {
+      "games": 8,
+      "wins": 8,
+      "losses": 0,
+      "draws": 0,
+      "win_rate": 1.0
+    }
+  },
+  "stalls": 0,
+  "refusals": 23,
+  "errors": 0,
+  "truncated": 0,
+  "illegal": 0,
+  "report": "runs/stage10-scale/tower/s1-cold/standard"
+}

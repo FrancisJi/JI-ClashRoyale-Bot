@@ -1,0 +1,37 @@
+{
+  "builds": [
+    {
+      "runtime_crforge_commit": "00739ac285fd7499d1c2d051376b86f1d1e3b25c",
+      "towerbench_eval_commit": "b4301987855b864d91e365aac37f391aca957029",
+      "purpose": "Stage 10 runtime",
+      "data": "17.456.261213",
+      "games": 2,
+      "decisions": 602,
+      "diagnostic": "towerbench-test.json",
+      "all_eight_checks_pass": true,
+      "illegal_actions": 0
+    },
+    {
+      "runtime_crforge_commit": "42266ec7c7b1c93ddab29d96508f6b9c7f17715f",
+      "towerbench_eval_commit": "b1e91e8335c68207b00c2a93ea4da69c4a0d2b9e",
+      "purpose": "TowerBench site's published environment",
+      "data": "17.456.261213",
+      "games": 2,
+      "decisions": 602,
+      "diagnostic": "towerbench-test-current.json",
+      "all_eight_checks_pass": true,
+      "illegal_actions": 0
+    },
+    {
+      "runtime_crforge_commit": "d24881078deb48a8266b8d921da9b5179147d7f5",
+      "towerbench_eval_commit": "b1e91e8335c68207b00c2a93ea4da69c4a0d2b9e",
+      "purpose": "TowerBench Eval 0.3.0 rules pin, strict",
+      "data": "17.456.261213",
+      "games": 2,
+      "decisions": 602,
+      "diagnostic": "towerbench-test-toolkit.json",
+      "all_eight_checks_pass": true,
+      "illegal_actions": 0
+    }
+  ]
+}

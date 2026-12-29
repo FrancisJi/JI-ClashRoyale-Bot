@@ -1,0 +1,98 @@
+{
+  "name": "JI-1.0",
+  "author": "Francis Ji",
+  "release_tag": "v1.0.0",
+  "mode": "specialist",
+  "artifact": "JI-1.0.onnx",
+  "artifact_bytes": 36429723,
+  "sha256": "c04368a76cefb15acb1d5de25ef119f322279fe14d6dd43daf71d891b528e580",
+  "license": "MIT",
+  "pretrained": {
+    "author": "willyy5",
+    "revision": "d7f3ee9b74d4427a239cc1ce22daa104c1c8dd4e",
+    "url": "https://huggingface.co/willyy5/GolemSmash/tree/d7f3ee9b74d4427a239cc1ce22daa104c1c8dd4e",
+    "model_vocabulary": "17.456.261210"
+  },
+  "training_contribution": {
+    "method": "Stage 10 ordinary PPO with cold sampling",
+    "arm": "s1-cold",
+    "seed": 681419,
+    "games": 1920,
+    "updates_from_checkpoint": 15,
+    "checkpoint": 14,
+    "default_deck": {
+      "name": "golem",
+      "cards": [
+        "InfernoDragon",
+        "SkeletonArmy",
+        "DarkWitch",
+        "GoblinCurse",
+        "Golem",
+        "Miner",
+        "SkeletonKing",
+        "Zap"
+      ],
+      "tower": "King_PrincessTowers",
+      "slots": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "historical_local_protocol": {
+    "engine": "00739ac285fd7499d1c2d051376b86f1d1e3b25c",
+    "tables": "17.456.261213",
+    "level": 11,
+    "tower_level": 11,
+    "decision_ticks": 5,
+    "action_delay_ticks": 20,
+    "mask_version": 2,
+    "temperature": 0.25,
+    "policy": "Bernoulli wait then temperature-scaled legal slot and tile; categorical inverse CDF",
+    "snapshot": "d46587e8335f45b011420d8027c8de1f1116474a64b8292f2b1a91e9348249d5",
+    "towerbench_tool": "b4301987855b864d91e365aac37f391aca957029",
+    "evaluation_seed": 319121097
+  },
+  "independent_paired_eval": {
+    "independent_games": {
+      "n": 320,
+      "wins": 203,
+      "losses": 117,
+      "draws": 0,
+      "win_rate": 0.634375,
+      "score": 0.634375,
+      "ci95": [
+        0.5875,
+        0.678125
+      ]
+    },
+    "independent_base": {
+      "n": 320,
+      "wins": 205,
+      "losses": 115,
+      "draws": 0,
+      "win_rate": 0.640625,
+      "score": 0.640625,
+      "ci95": [
+        0.60625,
+        0.675
+      ]
+    },
+    "independent_pair_delta": {
+      "pp": -0.625,
+      "ci95": [
+        -4.6875,
+        3.4374999999999933
+      ],
+      "informative_deals": 41
+    },
+    "stable_superiority": false
+  },
+  "training_uses_real_player_replays": false
+}

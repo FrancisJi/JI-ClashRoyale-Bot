@@ -1,0 +1,24 @@
+{
+  "name": "golem",
+  "cards": [
+    "InfernoDragon",
+    "SkeletonArmy",
+    "DarkWitch",
+    "GoblinCurse",
+    "Golem",
+    "Miner",
+    "SkeletonKing",
+    "Zap"
+  ],
+  "tower": "King_PrincessTowers",
+  "slots": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

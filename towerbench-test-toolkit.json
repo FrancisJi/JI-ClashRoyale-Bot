@@ -1,0 +1,184 @@
+{
+  "bot": "ji_towerbench:make",
+  "game_data": "17.456.261213",
+  "card_level": 11,
+  "tower_level": 11,
+  "passed": true,
+  "passed_strict": true,
+  "warnings": 0,
+  "failures": 0,
+  "checks": [
+    {
+      "key": "interface",
+      "label": "Interface & crashes",
+      "status": "PASS",
+      "detail": "0 errors across 2 games (seat 0 & seat 1)",
+      "metrics": {
+        "games": 2,
+        "bot_errors": 0,
+        "faults": 0
+      }
+    },
+    {
+      "key": "legality",
+      "label": "Action mask & legality",
+      "status": "PASS",
+      "detail": "0 illegal actions (602 decisions)",
+      "metrics": {
+        "illegal": 0,
+        "decisions": 602,
+        "run_refusals": 0,
+        "ability_run_refusals": 0
+      }
+    },
+    {
+      "key": "seat_symmetry",
+      "label": "Seat symmetry",
+      "status": "PASS",
+      "detail": "seat 0: 7.0 plays/game | seat 1: 8.0 plays/game",
+      "metrics": {
+        "seat0_plays_per_game": 7.0,
+        "seat1_plays_per_game": 8.0
+      }
+    },
+    {
+      "key": "activity",
+      "label": "Activity",
+      "status": "PASS",
+      "detail": "7.5 plays/game (no wait-lock / stall)",
+      "metrics": {
+        "plays_per_game": 7.5,
+        "stalled_games": 0,
+        "max_capped_wait_streak": 0,
+        "earliest_stall_tick": null
+      }
+    },
+    {
+      "key": "evo_hero_readiness",
+      "label": "Evo / Hero readiness",
+      "status": "PASS",
+      "detail": "Hero/Champion abilities: 2 / 44 legal windows used",
+      "metrics": {
+        "ability_plays": 2,
+        "ability_windows": 44
+      }
+    },
+    {
+      "key": "state_reset",
+      "label": "State reset hygiene",
+      "status": "PASS",
+      "detail": "bit-identical replay across back-to-back episodes",
+      "metrics": {
+        "deterministic_reset": true
+      }
+    },
+    {
+      "key": "realtime",
+      "label": "Real-time eligibility",
+      "status": "PASS",
+      "detail": "0 hangs (>3.0s) | p50: 8.9 ms overall, 12.6 ms non-WAIT",
+      "metrics": {
+        "hangs": 0,
+        "p50_ms": 8.86,
+        "non_wait_p50_ms": 12.63
+      }
+    },
+    {
+      "key": "fair_play",
+      "label": "Fair-play boundary",
+      "status": "PASS",
+      "detail": "public state only; hidden-deck invariance passed",
+      "metrics": {
+        "hidden_deck_invariant": true
+      }
+    }
+  ],
+  "diagnostics": {
+    "towerbench_version": "0.3.0",
+    "bot": "ji_towerbench:make",
+    "bot_meta": {
+      "bot_class": "JI10",
+      "needs_fields": false,
+      "needs_oracle": false,
+      "max_batch": 16
+    },
+    "pins": {
+      "engine": "main-d2488107",
+      "commit": "d2488107",
+      "data": "17.456.261213",
+      "content_sha": "666a01abe1ec55d734922c52b5b585480b37aa38",
+      "vocabulary_hash": "87da846bcc5fcddc590b4cc83a6aa9f1f179b588c7e00d9605cc8810a8a3cc73",
+      "schema": 5,
+      "mask_version": 2
+    },
+    "card_level": 11,
+    "hardware": {
+      "cpu": "Apple M5",
+      "gpu": null
+    },
+    "games": 2,
+    "decisions": 602,
+    "wait_pct": 97.5,
+    "card_plays": 13,
+    "plays_per_game": 7.5,
+    "first_play_tick_median": 165,
+    "slot_plays": [
+      0,
+      3,
+      5,
+      5
+    ],
+    "ability_plays": 2,
+    "ability_windows": 44,
+    "seats": {
+      "seat0": {
+        "games": 1,
+        "win_rate": 1.0,
+        "plays_per_game": 7.0,
+        "mean_col": 7.5,
+        "mean_row": 11.67,
+        "own_half_pct": 66.7,
+        "left_half_pct": 33.3,
+        "illegal": 0,
+        "run_refusals": 0,
+        "errors": 0,
+        "stalls": 0
+      },
+      "seat1": {
+        "games": 1,
+        "win_rate": 1.0,
+        "plays_per_game": 8.0,
+        "mean_col": 5.43,
+        "mean_row": 11.43,
+        "own_half_pct": 85.7,
+        "left_half_pct": 57.1,
+        "illegal": 0,
+        "run_refusals": 0,
+        "errors": 0,
+        "stalls": 0
+      }
+    },
+    "illegal_actions": 0,
+    "refusal_counts": {},
+    "refusal_samples": [],
+    "run_refusals": 0,
+    "run_refusal_counts": {},
+    "run_refusal_samples": [],
+    "ability_run_refusals": 0,
+    "ability_run_refusal_counts": {},
+    "stalled_games": 0,
+    "stalled_to_end": 0,
+    "max_capped_wait_streak": 0,
+    "earliest_stall_tick": null,
+    "stall_samples": [],
+    "bot_errors": 0,
+    "error_samples": [],
+    "hangs": 0,
+    "hang_samples": [],
+    "faults": 0,
+    "fault_samples": [],
+    "bot_stats": {},
+    "hints": [],
+    "has_issues": false
+  }
+}
